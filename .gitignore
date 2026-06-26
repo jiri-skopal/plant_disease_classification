@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Assignment / local assets
+*.png
+
+# Dataset (downloaded automatically by the notebook)
+PlantVillage-Dataset-master/
+master.zip
+
+# Generated artifacts
+outliers_color_hist/
+*.pth
+
+# Experiment tracking
+wandb/

@@ -1,0 +1,10 @@
+torch
+torchvision
+pandas
+matplotlib
+tqdm
+opencv-python
+scikit-learn
+seaborn
+transformers
+kagglehub
